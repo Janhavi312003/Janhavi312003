@@ -46,7 +46,7 @@
 
 <div align="center">
 
-**🎓 M.Sc. Blockchain Technology** @ MIT-WPU&nbsp; · &nbsp;**💼 Ex-Intern** @ TimeChain Labs&nbsp; · &nbsp;**🌱 Open Source** @ Rootstock
+**🙋 Volunteer** @ Devcon 8&nbsp; · &nbsp;**💼 Ex-Intern** @ TimeChain Labs&nbsp; · &nbsp;**🌱 Open Source** @ Rootstock
 
 </div>
 
@@ -139,26 +139,6 @@ I build **full-stack applications, backend systems, AI-powered tools, and blockc
 <tr>
 <td width="50%" valign="top">
 
-### 🔒 [StealthPay](https://github.com/kilobyte-developer/stealth-pay-team1)
-**Privacy-Preserving Web3 Payments · Team project**
-
-Private payment flows using stealth addresses and x402 payment integration on Avalanche Fuji Testnet.
-
-`Solidity` `TypeScript` `Next.js` `Avalanche Fuji` `x402`
-
-<details>
-<summary>Details</summary>
-<br/>
-
-- Integrated x402 payment flows
-- Worked on stealth payment functionality
-- Explored privacy-preserving sender and receiver interactions
-
-</details>
-
-</td>
-<td width="50%" valign="top">
-
 ### 🧠 [Ragora](https://github.com/Janhavi312003/Ragora)
 **AI-Powered Document Intelligence**
 
@@ -178,8 +158,6 @@ Upload PDFs and ask questions about them — answers grounded in your documents 
 </details>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🌾 [AgriChain](https://github.com/Janhavi312003/AgriChain)
@@ -201,6 +179,8 @@ A decentralized marketplace connecting farmers and buyers through transparent on
 </details>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 💸 [ChainPay](https://github.com/Janhavi312003/ChainPay)
@@ -218,6 +198,26 @@ Organizations manage employees and run salary payments directly through smart co
 - On-chain salary payments
 - Payment status tracking
 - Smart contract access control
+
+</details>
+
+</td>
+<td width="50%" valign="top">
+
+### 🔒 [StealthPay](https://github.com/kilobyte-developer/stealth-pay-team1)
+**Privacy-Preserving Web3 Payments · Team project**
+
+Private payment flows using stealth addresses and x402 payment integration on Avalanche Fuji Testnet.
+
+`Solidity` `TypeScript` `Next.js` `Avalanche Fuji` `x402`
+
+<details>
+<summary>Details</summary>
+<br/>
+
+- Integrated x402 payment flows
+- Worked on stealth payment functionality
+- Explored privacy-preserving sender and receiver interactions
 
 </details>
 
