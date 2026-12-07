@@ -316,7 +316,7 @@ I'm open to **Full-Stack**, **Backend**, and **Web3 Engineer** roles, and to int
 <a href="https://x.com/JSonurkar">
 <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" />
 </a>
-<a href="https://portfolio-tau-eight-23.vercel.app/">
+<a href="https://www.janhavisonurkar.dev/">
 <img src="https://img.shields.io/badge/Portfolio-A78BFA?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" />
 </a>
 <a href="mailto:janhavisonurkar00@gmail.com">
