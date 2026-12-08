@@ -5,7 +5,7 @@
 
 <br/>
 
-<a href="https://portfolio-tau-eight-23.vercel.app/">
+<a href="https://www.janhavisonurkar.dev/">
 <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=safari&logoColor=A78BFA" alt="Portfolio" />
 </a>
 <a href="#about">
