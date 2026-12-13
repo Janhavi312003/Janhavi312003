@@ -1,6 +1,6 @@
-<!-- Banner: upload banner.svg to the root of this repo (same folder as README.md). -->
+<!-- Banner: file lives at assets/banner.svg in this repo. -->
 <p align="center">
-  <img src="./banner.svg" alt="Janhavi Sonurkar: Full-Stack Developer, Backend, AI Applications, Web3" width="100%" />
+  <img src="./assets/banner.svg" alt="Janhavi Sonurkar: Full-Stack Developer, Backend, AI Applications, Web3" width="100%" />
 </p>
 
 # Hi, I'm Janhavi Sonurkar 👋
